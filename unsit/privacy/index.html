@@ -67,7 +67,7 @@
 
   <article id="en" lang="en">
     <h1>Privacy Policy</h1>
-    <p class="updated">Effective 7 October 2026</p>
+    <p class="updated">Effective 1 December 2026</p>
 
     <div class="summary">
       <strong>In short</strong>
@@ -86,17 +86,27 @@
       <li><strong>Physical activity</strong>: step counts from the phone’s step sensor, and walking, running, cycling and vehicle detection from Android and Google Play services. Used to show steps, active minutes and trips.</li>
       <li><strong>Sitting and sleep estimates</strong>, derived on the phone from activity and from periods when the phone is not used.</li>
       <li><strong>App usage statistics</strong> (only if you allow Usage Access): when the phone was used and which apps were open. Used to show screen time, to tell sitting with the phone from sitting without it, and to estimate sleep.</li>
+      <li><strong>Precise location</strong> (only if you turn on Location (GPS) in Settings; off by default): GPS positions recorded while you move, including when the app is closed or not in use. Used to measure the distance and pace of your walks and to detect car, bus and train rides and cycling more accurately. See “Location” below.</li>
       <li><strong>Health Connect data</strong> (only if you connect Health Connect): steps, exercise sessions, sleep and weight recorded by your watch, band, ring or smart scale. See “Health Connect” below.</li>
       <li><strong>Settings</strong> such as units, goals, language and theme.</li>
     </ul>
-    <p>The app does not collect your location, contacts, photos, messages or any identifiers for advertising.</p>
+    <p>The app does not collect your contacts, photos, messages or any identifiers for advertising.</p>
 
     <h2>Where the information is stored</h2>
     <p>All of this information is stored only in the app’s private storage on your phone. Unsit does not request internet access, so it cannot send your data to us or anyone else. We have no servers and no way to see your data.</p>
     <p>Detailed per-minute records are deleted automatically within 7 days; daily summaries are kept until you delete them as described below.</p>
 
     <h2>Google Play services</h2>
-    <p>To detect activities and sleep and to count steps when the sensor misses them, Unsit uses the Activity Recognition, Sleep and Recording APIs of Google Play services. These run on your phone, and the results are delivered to the app on the device. Google Play services are provided by Google and covered by the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
+    <p>To detect activities and sleep and to count steps when the sensor misses them, Unsit uses the Activity Recognition, Sleep and Recording APIs of Google Play services, and, if you turn on Location (GPS), the Fused Location Provider to get your position. These run on your phone, and the results are delivered to the app on the device. Google Play services are provided by Google and covered by the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
+
+    <h2>Location</h2>
+    <p>Location is optional and off by default. When you turn on Location (GPS) in Settings, Unsit first explains why it needs your location and then asks Android for precise location and for “Allow all the time”. Background access is needed because walks and rides happen while the phone is in your pocket and the app is closed.</p>
+    <ul>
+      <li><strong>What is recorded</strong>: latitude, longitude, accuracy, speed and time of GPS positions. GPS runs only while you move; when you stay in one place it pauses or checks rarely.</li>
+      <li><strong>What it is used for</strong>: measuring the distance and pace of walks, telling real car, bus and train rides from false ones (for example, when the phone shook but stayed in one place), and detecting cycling. The app shows only distances, paces and ride times; it does not show maps or places.</li>
+      <li><strong>Where it is kept</strong>: only in the app’s private storage on your phone, and deleted automatically after 7 days. Locations are never sent to us or anyone else, never sold, and never used for advertising or any purpose other than the features above. Backup files you export in Settings do not include locations.</li>
+      <li><strong>Turning it off</strong>: turn off Location (GPS) in Settings at any time; this stops GPS and deletes all stored locations. You can also revoke the location permission in Android Settings.</li>
+    </ul>
 
     <h2>Health Connect</h2>
     <p>If you choose to connect Health Connect in Settings, Unsit asks for permission to read the data types below. Unsit only reads from Health Connect; it never writes, changes or deletes anything there. Each type is used only for the feature described:</p>
@@ -111,12 +121,13 @@
     <p>Unsit’s use of information received from Health Connect adheres to the <a href="https://support.google.com/googleplay/android-developer/answer/12991134">Health Connect Permissions policy</a>, including the Limited Use requirements. You can disconnect Unsit or revoke any of these permissions at any time in Health Connect.</p>
 
     <h2>Backups</h2>
-    <p>If Android backup is turned on for your phone, Android may include the app’s data in your device backup in your Google account, so it can be restored on a new phone. This backup is managed by Android and Google, not by us, and you can turn it off in your phone’s settings.</p>
+    <p>If Android backup is turned on for your phone, Android may include the app’s data, including locations from the last 7 days, in your device backup in your Google account, so it can be restored on a new phone. This backup is managed by Android and Google, not by us, and you can turn it off in your phone’s settings.</p>
 
     <h2>Permissions</h2>
     <ul>
       <li><strong>Physical activity</strong>: to count steps and detect walking, running and cycling.</li>
       <li><strong>Notifications</strong> and <strong>foreground service</strong>: to keep tracking running in the background and show today’s progress in an ongoing notification.</li>
+      <li><strong>Location</strong>, precise and all the time (optional): to measure walks and detect rides and cycling while the app is closed, as described in “Location” above. A foreground service of type location keeps GPS running while you move.</li>
       <li><strong>Usage access</strong> (optional): for screen time, sitting and sleep estimates, as described above.</li>
       <li><strong>Start at boot</strong>: to resume tracking after the phone restarts.</li>
       <li><strong>Health Connect</strong> (optional): to read steps, exercise sessions, sleep and weight from your wearables, including in the background, as described above.</li>
@@ -125,7 +136,7 @@
 
     <h2>Your choices and deleting your data</h2>
     <ul>
-      <li>Turn tracking or sleep tracking off in the app’s settings at any time.</li>
+      <li>Turn tracking, sleep tracking or Location (GPS) off in the app’s settings at any time. Turning off Location (GPS) deletes all stored locations.</li>
       <li>Delete all data by opening Android Settings → Apps → Unsit → Storage → Clear storage, or by uninstalling the app.</li>
     </ul>
     <p>Since we don’t hold any of your data, there is nothing for us to access, correct or delete on our side.</p>
@@ -145,7 +156,7 @@
 
   <article id="ru" lang="ru" hidden>
     <h1>Политика конфиденциальности</h1>
-    <p class="updated">Действует с 7 октября 2026 г.</p>
+    <p class="updated">Действует с 1 декабря 2026 г.</p>
 
     <div class="summary">
       <strong>Коротко</strong>
@@ -164,17 +175,27 @@
       <li><strong>Физическая активность</strong>: шаги с датчика шагов телефона, а также распознавание ходьбы, бега, езды на велосипеде и поездок средствами Android и сервисов Google Play. Нужна для показа шагов, активных минут и поездок.</li>
       <li><strong>Оценки времени сидения и сна</strong>, которые вычисляются на телефоне по активности и периодам, когда телефоном не пользуются.</li>
       <li><strong>Статистика использования приложений</strong> (только если вы разрешите доступ): когда использовался телефон и какие приложения были открыты. Нужна для экранного времени, чтобы отличать сидение с телефоном от сидения без него и оценивать сон.</li>
+      <li><strong>Точное местоположение</strong> (только если вы включите «Местоположение (GPS)» в настройках; по умолчанию выключено): координаты GPS, записанные во время движения, в том числе когда приложение закрыто или не используется. Нужно, чтобы измерять расстояние и темп прогулок и точнее распознавать поездки на машине, автобусе и поезде и езду на велосипеде. См. раздел «Местоположение» ниже.</li>
       <li><strong>Данные Health Connect</strong> (только если вы подключите Health Connect): шаги, тренировки, сон и вес, записанные часами, браслетом, кольцом или умными весами. См. раздел «Health Connect» ниже.</li>
       <li><strong>Настройки</strong>: единицы измерения, цели, язык и тема.</li>
     </ul>
-    <p>Приложение не собирает ваше местоположение, контакты, фото, сообщения и рекламные идентификаторы.</p>
+    <p>Приложение не собирает ваши контакты, фото, сообщения и рекламные идентификаторы.</p>
 
     <h2>Где хранится информация</h2>
     <p>Вся эта информация хранится только в закрытом хранилище приложения на вашем телефоне. Unsit не запрашивает доступ к интернету, поэтому не может отправить ваши данные нам или кому-либо ещё. У нас нет серверов и нет возможности видеть ваши данные.</p>
     <p>Подробные поминутные записи автоматически удаляются в течение 7 дней; дневные итоги хранятся, пока вы их не удалите, как описано ниже.</p>
 
     <h2>Сервисы Google Play</h2>
-    <p>Чтобы распознавать активность и сон и учитывать шаги, которые пропустил датчик, Unsit использует Activity Recognition, Sleep и Recording API сервисов Google Play. Они работают на вашем телефоне, и результаты передаются приложению на устройстве. Сервисы Google Play предоставляются Google, и на них распространяется <a href="https://policies.google.com/privacy?hl=ru">Политика конфиденциальности Google</a>.</p>
+    <p>Чтобы распознавать активность и сон и учитывать шаги, которые пропустил датчик, Unsit использует Activity Recognition, Sleep и Recording API сервисов Google Play, а если включено «Местоположение (GPS)», то и Fused Location Provider для определения местоположения. Они работают на вашем телефоне, и результаты передаются приложению на устройстве. Сервисы Google Play предоставляются Google, и на них распространяется <a href="https://policies.google.com/privacy?hl=ru">Политика конфиденциальности Google</a>.</p>
+
+    <h2>Местоположение</h2>
+    <p>Местоположение — функция по желанию, по умолчанию выключена. Когда вы включаете «Местоположение (GPS)» в настройках, Unsit сначала объясняет, зачем ему местоположение, а затем запрашивает у Android точное местоположение и вариант «Разрешить в любом режиме». Доступ в фоне нужен, потому что прогулки и поездки происходят, когда телефон в кармане, а приложение закрыто.</p>
+    <ul>
+      <li><strong>Что записывается</strong>: широта, долгота, точность, скорость и время координат GPS. GPS работает только во время движения; когда вы остаётесь на месте, он приостанавливается или проверяет редко.</li>
+      <li><strong>Для чего используется</strong>: чтобы измерять расстояние и темп прогулок, отличать настоящие поездки на машине, автобусе и поезде от ложных (например, когда телефон трясло, но он оставался на месте) и распознавать езду на велосипеде. Приложение показывает только расстояния, темп и время поездок; карты и места не показываются.</li>
+      <li><strong>Где хранится</strong>: только в закрытом хранилище приложения на вашем телефоне и автоматически удаляется через 7 дней. Местоположение никогда не отправляется нам или кому-либо ещё, не продаётся и не используется для рекламы и любых других целей, кроме функций выше. Файлы резервной копии, которые вы экспортируете в настройках, не содержат местоположений.</li>
+      <li><strong>Как выключить</strong>: выключите «Местоположение (GPS)» в настройках в любой момент — GPS остановится, а все сохранённые местоположения будут удалены. Также можно отозвать разрешение на доступ к местоположению в настройках Android.</li>
+    </ul>
 
     <h2>Health Connect</h2>
     <p>Если вы подключите Health Connect в настройках, Unsit запросит разрешение на чтение перечисленных ниже типов данных. Unsit только читает данные из Health Connect и никогда ничего там не записывает, не изменяет и не удаляет. Каждый тип используется только для указанной функции:</p>
@@ -189,12 +210,13 @@
     <p>Использование Unsit информации, полученной из Health Connect, соответствует <a href="https://support.google.com/googleplay/android-developer/answer/12991134?hl=ru">Правилам в отношении разрешений Health Connect</a>, включая требования об ограниченном использовании. Отключить Unsit или отозвать любое из этих разрешений можно в любой момент в Health Connect.</p>
 
     <h2>Резервные копии</h2>
-    <p>Если на телефоне включено резервное копирование Android, данные приложения могут попасть в резервную копию устройства в вашем аккаунте Google, чтобы их можно было восстановить на новом телефоне. Этим копированием управляют Android и Google, а не мы; его можно отключить в настройках телефона.</p>
+    <p>Если на телефоне включено резервное копирование Android, данные приложения, включая местоположения за последние 7 дней, могут попасть в резервную копию устройства в вашем аккаунте Google, чтобы их можно было восстановить на новом телефоне. Этим копированием управляют Android и Google, а не мы; его можно отключить в настройках телефона.</p>
 
     <h2>Разрешения</h2>
     <ul>
       <li><strong>Физическая активность</strong>: подсчёт шагов и распознавание ходьбы, бега и езды на велосипеде.</li>
       <li><strong>Уведомления</strong> и <strong>фоновая служба</strong>: чтобы отслеживание работало в фоне и прогресс за день был виден в постоянном уведомлении.</li>
+      <li><strong>Местоположение</strong>, точное и в любом режиме (по желанию): чтобы измерять прогулки и распознавать поездки и езду на велосипеде, когда приложение закрыто, как описано в разделе «Местоположение» выше. Фоновая служба типа location поддерживает работу GPS во время движения.</li>
       <li><strong>Доступ к статистике использования</strong> (по желанию): для экранного времени, оценки сидения и сна, как описано выше.</li>
       <li><strong>Запуск при включении</strong>: чтобы продолжать отслеживание после перезагрузки телефона.</li>
       <li><strong>Health Connect</strong> (по желанию): чтение шагов, тренировок, сна и веса с носимых устройств, в том числе в фоне, как описано выше.</li>
@@ -203,7 +225,7 @@
 
     <h2>Ваш выбор и удаление данных</h2>
     <ul>
-      <li>Отслеживание и отслеживание сна можно выключить в настройках приложения в любой момент.</li>
+      <li>Отслеживание, отслеживание сна и «Местоположение (GPS)» можно выключить в настройках приложения в любой момент. При выключении «Местоположения (GPS)» все сохранённые местоположения удаляются.</li>
       <li>Чтобы удалить все данные, откройте Настройки Android → Приложения → Unsit → Хранилище → Очистить хранилище или удалите приложение.</li>
     </ul>
     <p>Поскольку мы не храним ваши данные, с нашей стороны нечего просматривать, исправлять или удалять.</p>
